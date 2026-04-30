@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+dist
+server/public
+*.tar.gz
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+.vscode
+.idea
+*.swp
+*.swo
+Thumbs.db
+
+# Vite
+vite.config.ts.*
+
+# Capacitor native projects (generated — re-create with `cap add`)
+# Remove these entries if you DO want to commit the native shell.
+ios
+android
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+coverage
+.nyc_output

@@ -1,0 +1,76 @@
+To display coincidences between weather and symptoms for Weather Flare in an accessible, data-rich way, the system should record each event with exact time, place, and full weather parameters, using interfaces designed for structured input and inclusive visualization. Below is a developer brief covering the end-to-end workflow, data model, and accessibility features required for such an app.
+
+### Core Workflow and System Overview
+
+- Users log symptoms via a simple and accessible form; the system automatically captures timestamp and precise location alongside all relevant weather metrics at that moment (like temperature, humidity, air pressure, wind speed/direction, precipitation, pollen, and air quality) [1][2].
+- Data is structured so that each "event" links a symptom entry and weather profile, making it easy to correlate and visualize patterns over time or location [3][4][5].
+
+### Data Capture and Storage
+
+- Record every symptom entry with:
+  - Datetime (include timezone, use ISO standard for storage).
+  - Location (GPS coordinates, resolved to user-preferred granularity).
+  - Weather parameters: temperature (current/"feels like"), humidity, pressure, precipitation, wind speed/direction, visibility, air quality/pollution, pollen count, and UV index [1][2][6].
+  - User’s symptom description, impact score, and any custom tags.
+- Use a secure back-end (cloud or device-based) to store each record as a complete “snapshot” [4][3].
+
+### Display and Visualization Principles
+
+- Summarize coincidences with highly visual, accessible dashboards:
+  - Timeline views showing events with color-coded weather conditions.
+  - Table views as an alternative, with column headers: Time, Location, Symptom, Weather details [7].
+  - Interactive charts or graphs for trends/correlations (bar, line, scatterplot), with color schemes tested for contrast and color-blind accessibility [8][7][9].
+  - Map view: Pins where coincidences occurred, with layered weather overlays (make maps alt-text friendly, and provide data tables as alternatives) [7][3].
+- All visuals should include textual/numerical values—not just icons or colors—for screen reader support [7][8].
+
+### Accessibility and Customization
+
+- Fully keyboard and screen reader navigable; readable font choices with adjustable sizes/contrast [10][7][8].
+- Users can hide irrelevant or sensitive trackers and customize which metrics appear in visualizations [11][3].
+- Provide alternative downloadable CSV or Excel tables for offline and accessible analysis [7].
+- Enable export for sharing with clinicians or carers in accessible formats [4].
+
+### Example Data Model (Developer Reference)
+
+| Field            | Type         | Description                      |
+|------------------|--------------|----------------------------------|
+| event_id         | string/uuid  | Unique record identifier         |
+| timestamp        | datetime     | UTC with local timezone          |
+| latitude         | float        | GPS latitude                     |
+| longitude        | float        | GPS longitude                    |
+| location_desc    | string       | Place name/address (optional)    |
+| symptom          | string       | User-entered or selected         |
+| symptom_intensity| integer(1-10)| Severity scale                   |
+| weather          | object       | JSON object with all metrics     |
+| custom_tags      | array/string | (Optional user-defined markers)  |
+
+### Brief for App Developer
+
+- Build cross-platform (iOS/Android/Web) using frameworks that support accessible UI components out of the box.
+- Integrate reliable weather APIs (e.g., Met Office, OpenWeather, or AccuWeather) and location services.
+- Prioritize data privacy, giving users control over what info is shared or exported.
+- Design for both self-management and clinical usage: logs must be exportable, and interfaces must be plain, structured, and free from unnecessary clutter.
+
+This approach ensures rich, structured, and accessible symptom-weather correlation data, equipping users and clinicians with actionable insight while meeting inclusive technology standards [10][3][7][11][4].
+
+Sources
+[1] A Data Model for a Weather App - Redgate Software https://www.red-gate.com/blog/a-data-model-for-a-weather-app
+[2] How to Leverage Real-Time Weather APIs in Your Projects https://techreviewer.co/blog/from-zero-to-weather-app-how-to-leverage-real-time-weather-apis-in-your-projects
+[3] WeatherMind: Health & Forecast 13+ - App Store https://apps.apple.com/gb/app/weathermind-health-forecast/id6448552322
+[4] 5 Apps for Symptom Diary & Health Journaling (2020) - Teamscope https://www.teamscopeapp.com/blog/5-diary-apps-for-tracking-symptoms
+[5] WeatherMind: Health & Forecast – Apps on Google Play https://play.google.com/store/apps/details?id=com.nettlebit.weathermind&hl=en_GB
+[6] Weather Apps for Photographers - Essential Guide - Andy Farrer https://www.andyfarrer.co.uk/blogpost/64/weather-apps-for-photographers-essential-guide
+[7] 6 Ideas for Designing Accessible Climate Change Maps That ... https://www.maplibrary.org/10250/6-ideas-for-designing-accessible-climate-change-maps/
+[8] Styling charts for accessibility - GitHub Pages https://royal-statistical-society.github.io/datavisguide/docs/styling.html
+[9] What are the most effective ways to visualize weather data? https://www.linkedin.com/advice/0/what-most-effective-ways-visualize-weather-data-qv48f
+[10] The Met Office app is getting a refresh https://weather.metoffice.gov.uk/weather-app
+[11] Bearable Symptom Tracker App | Track Pain, Mood & Medication https://bearable.app
+[12] weather mobile app design - Dribbble https://dribbble.com/search/weather-mobile-app-design
+[13] Predicting Human Emotions Using Weather Forecast Models https://www.linkedin.com/pulse/predicting-human-emotions-using-weather-forecast-mood-shaikh-phd-pxz4f
+[14] The Weather Channel app has a new, customizable look https://www.weathercompany.com/news/the-weather-channel-app-unveils-new-experience-as-weather-becomes-more-disruptive-amid-a-rapidly-changing-climate/
+[15] Enhancing the accessibility of climate change data visuals https://tyndall.ac.uk/wp-content/uploads/2021/09/Data_Visuals_Guidance_Full_Report_0.pdf
+[16] Weather App Template royalty-free images - Shutterstock https://www.shutterstock.com/search/weather-app-template
+[17] Five Ways You Can Make Weather Data Highly Visual & ... https://www.davisinstruments.com/blogs/newsletter/five-ways-you-can-make-weather-data-highly-visual-powerful-with-weatherlink%C2%AE-console
+[18] 4 Tips to Level Up Your Date and Time Data https://www.esri.com/arcgis-blog/products/arcgis-online/mapping/4-tips-to-level-up-your-date-and-time-data-management
+[19] Best practices for storing temporal data - Esri Documentation https://doc.arcgis.com/en/allsource/1.3/visualization/best-practices-for-storing-temporal-data.htm
+[20] WeatherMind: Health & Forecast - App Store - Apple https://apps.apple.com/br/app/weathermind-health-forecast/id6448552322?l=en-GB

@@ -1,0 +1,90 @@
+Here is a full, detailed project specification including all features, UI logic, tracking/symptom ideas, and accessibility needs as discussed throughout this thread. This summary can be uploaded as a Word or plain text brief or pasted into Replit AI’s prompt for project generation.
+
+***
+
+**WeatherFlare: Complete Project Brief for Replit AI**
+
+**Vision:**  
+Build an accessible, neurodivergent-friendly web application that combines live weather, air quality, mood tracking, symptom/medication logging, and analytics, all with step-by-step, color-coded, accessible interface logic. Target users are disabled and/or neurodivergent individuals wishing to understand and manage the relationship between weather, mood, symptoms, and daily health choices in real time and historically.
+
+***
+
+### Core Goals
+
+- All features run fully in the browser; user data remains private and local unless explicitly exported.
+- Real-time weather and air quality data for user-selected locations.
+- Color-only mood tracking/buttons (red/yellow/green) with accessible ARIA labels—no text on the button itself.
+- Tracking daily symptoms (by condition), medication/treatment logging, relief actions, and notes.
+- Analytics correlating weather/air quality/daylight with mood and symptoms—daily summary with narrative and actionable tips.
+- Support for historical data entry (“backfilling” past days).
+- Optionally, integration of UK health/air quality API for contextual health alerts.
+- Figma-based UI upload and implementation (if available).
+
+***
+
+### Features & UI Logic
+
+1. **User Interface**
+   - Large, high-contrast color-coded mood buttons: Red = poor, Yellow = fair, Green = good; ARIA-labels only (“Mood: Good”, etc.)—no visible word on button.
+   - Workflow: Mood → Location Picker → Symptoms (by condition & body area, plus notes) → Medications/treatments/relief → Additional notes → Submit → Summary.
+   - One question per screen, logical keyboard navigation, and easy “back” to previous steps. Default locations include: Brighton, all main London areas (each a preset with coordinates), Thundersley, Southend-on-Sea.
+   - On load, or when a location changes, weather and air quality for that location should display in real time.
+   - Always show daylight metrics (sunrise/sunset/duration/daylight score) for SAD/pacing tracking.
+
+2. **Tracking Modules**
+   - Mood input first, using color-only buttons for quick, low-friction reporting.
+   - Symptom entry: grouped by condition (with optional body-area details and relief actions—checkbox or buttons for heat, rest, stretching etc.), plus open notes.
+   - Medication checklist: tick off known daily meds (editable/extendable), log extra as needed.
+   - Notes field: free-entry for pain, fatigue, triggers, or nonstandard symptoms.
+
+3. **Weather & Air Quality**
+   - Use Open-Meteo paid API via Apify, securely and with CORS handled.
+   - Display temperature, humidity, wind, air quality (PM2.5, PM10, O3, NO2), pressure, rain, and UV, all matched to hourly “now” and user location.
+   - Consider secondary air quality sources for more granular/historical backfill if feasible.
+
+4. **Analytics Dashboard**
+   - Trends: mood (color lines) and pain/symptoms over days.
+   - Correlations: symptom severity vs main weather/air quality variables; daylight vs mood.
+   - Simple correlation stats (Pearson/Spearman, computed in-browser for privacy).
+   - Highlight “top drivers” for symptom spikes.
+
+5. **Daily Summary**
+   - Provide an at-a-glance daily summary: overall rating, main aggravated symptoms, notable weather correlations, key relief actions, narrative text, and action tips.
+   - Optionally, auto-suggest practical pacing/adaptations based on patterns (e.g., “Consider extra pacing on high humidity days”).
+   - Save summaries, allow exports (CSV or plaintext) for healthcare visits or personal backup.
+
+6. **Privacy & Controls**
+   - Data never leaves device unless exported by user.
+   - Full field export for offline or healthcare-provider sharing.
+   - Transparent privacy explanations and clear “data stewardship” messaging.
+
+7. **Accessibility/Workflow**
+   - All inputs with “aria-label”, logical focus, dictation/keyboard ready, and high-contrast compliant.
+   - Only one question/input per view—step-by-step, no forced multi-tasking or confusing wizard screens.
+   - Always provide clear feedback/confirmation after each action.
+   - Optionally, allow voice and text for input throughout (considering speech-to-text accessibility features).
+
+***
+
+**Prompt for Replit AI / Developer**  
+- Start from the above spec and any attached Figma design file.
+- Use Open-Meteo data via Apify Actor endpoint for secure professional weather and air quality queries.
+- Build out the UI, mood/symptom flows, analytics, and narrative summary as described.
+- Prioritize simplicity, accessibility, and neurodivergent-friendly workflow (small focused steps, clear labels, little cognitive load).
+- Structure code so it’s modular and ready for future extension (other chronic conditions, export formats, extra charting).
+- Summarize which public health data or other APIs you’ll use if feasible for max UK context.
+
+***
+
+**This includes:**  
+- Mood tracking with red/yellow/green buttons and ARIA labels but no text.
+- Location and weather/air quality integration (named locations, live and historical).
+- Daily symptom, medication, relief, and notes tracking.
+- Dashboard analytics—trend lines, correlations, and summary analysis.
+- Concrete privacy guarantee.
+- Full accessibility and step-by-step workflow.
+- Narrative daily summary and action tips.
+
+You can copy and paste this to any code-gen AI, upload as a doc, or share as your exact project vision for WeatherFlare.
+
+Sources

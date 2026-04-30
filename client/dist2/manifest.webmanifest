@@ -1,0 +1,56 @@
+{
+  "name": "WeatherFlare",
+  "short_name": "WeatherFlare",
+  "description": "Real-time weather and air-quality alerts, correlated with how you feel.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#05426a",
+  "theme_color": "#05426a",
+  "orientation": "portrait-primary",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "categories": ["health", "lifestyle", "weather", "medical"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Log how I feel",
+      "short_name": "Log",
+      "url": "/tracking?source=shortcut",
+      "description": "Open the symptom tracker"
+    },
+    {
+      "name": "Today's forecast",
+      "short_name": "Forecast",
+      "url": "/?source=shortcut",
+      "description": "See today's weather and alerts"
+    }
+  ]
+}

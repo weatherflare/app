@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "//": "NOTE: This project uses a long-running Express server, which Vercel's serverless model does not host as-is. The recommended deployment is Fly.io (see fly.toml + Dockerfile), Railway, or Render. Vercel is viable only if the Express routes are ported into Vercel Functions under /api/*.ts — out of scope for the MVP build.",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/public"
+}

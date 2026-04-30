@@ -1,0 +1,406 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "skip": "Skip",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "error": "Error",
+    "success": "Success",
+    "search": "Search",
+    "noData": "No data available",
+    "retry": "Retry",
+    "letsGo": "Let's go!",
+    "getStarted": "Get Started"
+  },
+
+  "nav": {
+    "home": "Home",
+    "track": "Track",
+    "sleep": "Sleep",
+    "analytics": "Analytics",
+    "journey": "Journey",
+    "healthMap": "Health Map",
+    "profile": "Profile"
+  },
+
+  "consent": {
+    "age": {
+      "title": "Welcome to WeatherFlare",
+      "body": "Before you start, we need to check you're 18 or older. WeatherFlare isn't designed for children at this stage.",
+      "label": "Year you were born",
+      "tooYoung": "Sorry — WeatherFlare is for people 18 and over right now."
+    },
+    "notice": {
+      "title": "A quick heads-up",
+      "body1": "WeatherFlare helps you see how weather and air quality might be affecting how you feel. It's a <strong>wellness</strong> app — not a medical device — so it doesn't diagnose anything and you shouldn't use it in place of a doctor.",
+      "body2": "Everything you log stays on <strong>this device</strong> unless you choose otherwise on the next screens.",
+      "links": "You can read our <privacy>Privacy Notice</privacy> and <terms>Terms</terms> at any time.",
+      "accept": "I understand — continue"
+    },
+    "analytics": {
+      "title": "Help us improve the app?",
+      "body": "We'd like to count how many people use each feature — without seeing who you are or what you logged. No health data, no precise location, no email.",
+      "note": "You can change this any time in Profile → Privacy.",
+      "optIn": "Yes, share anonymous usage stats",
+      "optOut": "No, don't share anything"
+    },
+    "research": {
+      "title": "Help prove this works?",
+      "body1": "Once a week, WeatherFlare can send us only the summary numbers calculated on your phone — like \"weather pressure matched my symptoms 64% of the time\" — so we can prove the app actually helps.",
+      "body2": "Your raw logs never leave your phone. You can stop contributing, or ask us to delete what you've already sent, at any time.",
+      "optIn": "Yes, I'd like to help",
+      "optOut": "No thanks"
+    }
+  },
+
+  "walkthrough": {
+    "skipLabel": "Skip walkthrough",
+    "prevLabel": "Previous step",
+    "nextLabel": "Next step",
+    "finishLabel": "Finish walkthrough and start using the app",
+    "stepOf": "Step {{current}} of {{total}}",
+    "steps": {
+      "welcome": {
+        "title": "Welcome to WeatherFlare",
+        "body": "Track how weather affects your health — built for people living with chronic conditions like EDS, fibromyalgia, asthma, and migraine.",
+        "detail": "Log how you feel each day, and WeatherFlare will start finding patterns between your symptoms and the weather around you."
+      },
+      "tracking": {
+        "title": "Daily Tracking",
+        "body": "Tap Track each day to record your mood, symptoms, and where they hurt.",
+        "detail": "The body map lets you pinpoint affected areas. The more days you log, the more accurate your patterns become."
+      },
+      "sleep": {
+        "title": "Sleep Logging",
+        "body": "Record your bedtime, wake time, and sleep quality each morning.",
+        "detail": "WeatherFlare links your sleep to overnight weather — barometric pressure, temperature changes, and humidity — so you can see what's disrupting your rest."
+      },
+      "analytics": {
+        "title": "Your Analytics",
+        "body": "After a few days of logging, your Dashboard fills up with insights.",
+        "detail": "See mood trends, symptom frequency, weather correlations, and which conditions hurt most — all calculated from your real data."
+      },
+      "healthMap": {
+        "title": "Health Map",
+        "body": "A live map showing air quality, flu activity, and pollen levels near you.",
+        "detail": "Uses real data from government sensors, citizen science networks, and public health agencies — not estimates."
+      },
+      "journey": {
+        "title": "Journey Guide",
+        "body": "Planning a trip? Check how the weather at your destination might affect your symptoms.",
+        "detail": "Search any location and get a health-impact forecast based on your personal condition profile."
+      }
+    }
+  },
+
+  "home": {
+    "updateLocation": "Update Location",
+    "detecting": "Detecting...",
+    "help": "Help",
+    "enableLocation": "Enable Location",
+    "loadingWeather": "Loading weather data...",
+    "locationRequired": "Location Required",
+    "locationRequiredBody": "Weather Flare needs your location to show weather data and health recommendations.",
+    "enableGps": "Enable GPS Location",
+    "detectingLocation": "Detecting Location...",
+    "noWeatherData": "No weather data available",
+    "welcome": {
+      "title": "Welcome to Weather Flare",
+      "body": "Track how weather affects your health. This app shows you which environmental factors (temperature, humidity, pressure, air quality) might be triggering your symptoms.",
+      "green": "Green = Good conditions",
+      "yellow": "Yellow = Take care",
+      "red": "Red triangle = Tricky conditions"
+    },
+    "legend": {
+      "title": "Understanding the Display",
+      "trafficLight": "Traffic Light System",
+      "greenCircle": "Green Circle",
+      "greenDesc": "Safe - good conditions for you",
+      "yellowSquare": "Yellow Square",
+      "yellowDesc": "Moderate - take some care",
+      "redTriangle": "Red Triangle",
+      "redDesc": "Tricky - conditions may affect you",
+      "mainCircle": "Main Circle",
+      "mainCircleDesc": "The large circle shows which factors are at their worst level. The ring color reflects your overall conditions (green = good day, yellow = moderate, red = tricky day).",
+      "icons": "Icons"
+    },
+    "sections": {
+      "tempPressure": "Temperature & Pressure",
+      "primaryConditions": "Primary Conditions",
+      "primaryDesc": "High humidity affects breathing; wind and UV can worsen symptoms",
+      "additionalConditions": "Additional Conditions",
+      "additionalDesc": "Rain, clouds, and daylight affect mood and energy levels",
+      "airQuality": "Air Quality",
+      "airQualityDesc": "Poor air quality can trigger asthma and respiratory symptoms"
+    },
+    "metrics": {
+      "temperature": "Temperature",
+      "pressure": "Pressure",
+      "feelsLike": "Feels Like",
+      "windChill": "Wind Chill",
+      "humidity": "Humidity",
+      "wind": "Wind",
+      "uvIndex": "UV Index",
+      "rain": "Rain",
+      "clouds": "Clouds",
+      "daylight": "Daylight",
+      "pm25": "PM2.5",
+      "pm10": "PM10",
+      "ozone": "Ozone",
+      "no2": "NO₂"
+    },
+    "pressureHigh": "Great conditions — high pressure usually means a good day to be active",
+    "pressureLow": "Low pressure may trigger joint pain and migraines — take it easy",
+    "pressureStable": "Stable conditions today",
+    "vitaminD": "UK Health Tip: With limited daylight, consider taking vitamin D supplements (10 micrograms daily recommended by NHS).",
+    "showThresholds": "Show Health Thresholds Guide",
+    "hideThresholds": "Hide Health Thresholds Guide",
+    "thresholdsTitle": "What The Weather Means For Your Health",
+    "mainConcerns": "Main Concerns Today",
+    "whatYouCanDo": "What You Can Do",
+    "daylightInfo": "Daylight Info (SAD)",
+    "daylightHours": "Today you have {{hours}} hours of daylight",
+    "lowDaylightTip": "Low daylight may affect mood — consider light therapy or bright indoor lighting",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "remember": "Remember: These are general medical guidelines. As you track your symptoms, Weather Flare will learn what triggers YOUR specific conditions and give you personalized warnings."
+  },
+
+  "profile": {
+    "title": "Profile & Settings",
+    "subtitle": "Manage your health profile and medications",
+    "personalInfo": "Personal Information",
+    "ageRange": "Age Range",
+    "selectAgeRange": "Select age range",
+    "gender": "Gender",
+    "selectGender": "Select gender",
+    "skinTone": "Skin Tone (for UV sensitivity)",
+    "selectSkinTone": "Select skin tone",
+    "genderOptions": {
+      "male": "Male",
+      "female": "Female",
+      "nonBinary": "Non-binary",
+      "preferNot": "Prefer not to say"
+    },
+    "medications": {
+      "title": "My Medications",
+      "empty": "No medications added yet. Click \"Add Medication\" to get started.",
+      "add": "Add Medication",
+      "edit": "Edit Medication",
+      "name": "Medication Name",
+      "namePlaceholder": "e.g., Ibuprofen",
+      "dosage": "Dosage",
+      "dosagePlaceholder": "e.g., 200mg",
+      "frequency": "Frequency",
+      "frequencyPlaceholder": "e.g., Twice daily",
+      "linkedConditions": "Linked Conditions",
+      "photosensitivity": "Photosensitivity warning (increases sun sensitivity)",
+      "notes": "Notes",
+      "notesPlaceholder": "Optional notes about this medication...",
+      "nameRequired": "Name required",
+      "nameRequiredDesc": "Please enter a medication name",
+      "saved": "Profile saved!",
+      "savedDesc": "Your profile information has been updated",
+      "medicationAdded": "Medication added!",
+      "medicationUpdated": "Medication updated!",
+      "medicationDeleted": "Medication deleted",
+      "confirmDelete": "Are you sure you want to delete this medication?"
+    },
+    "conditions": {
+      "title": "Medical Conditions",
+      "quickAdd": "Quick Add Common Conditions",
+      "selectCondition": "Select a condition",
+      "customAdd": "Or Add Custom Condition",
+      "customPlaceholder": "Enter condition name (e.g., Arthritis, POTS, etc.)",
+      "asthma": "Asthma",
+      "migraine": "Migraine",
+      "eds": "Ehlers-Danlos Syndrome",
+      "fibromyalgia": "Fibromyalgia",
+      "sad": "Seasonal Affective Disorder (SAD)",
+      "pollenAllergy": "Pollen Allergy / Hay Fever",
+      "general": "General Health Tracking"
+    },
+    "location": {
+      "title": "Location Settings",
+      "current": "Current",
+      "notSet": "Not set",
+      "searchLabel": "Search for a location",
+      "searchPlaceholder": "Enter city name (e.g., Hove, Brighton, London)",
+      "or": "Or",
+      "useGps": "Use GPS Location",
+      "requestingGps": "Requesting GPS...",
+      "requestingGpsDesc": "Please allow location access if prompted",
+      "updated": "Location updated!",
+      "setTo": "Set to {{name}}",
+      "notFound": "Location not found",
+      "notFoundDesc": "Please try a different search term",
+      "searchError": "Failed to search for location"
+    },
+    "generateHistory": {
+      "title": "Generate History",
+      "body": "Create predicted symptom history based on real weather data from your location. Uses research from \"Cloudy with a Chance of Pain\" study to predict how weather would have affected your conditions.",
+      "usingLocation": "Using location: {{lat}}°, {{lon}}°",
+      "locationNeeded": "Location not available - please allow location access",
+      "timePeriod": "Time Period",
+      "months": "{{count}} Months",
+      "conditionsNeeded": "Add at least one medical condition above to generate history.",
+      "generate": "Generate {{months}} Months of Predicted History",
+      "complete": "Complete!",
+      "created": "History generated!",
+      "createdDesc": "Created {{count}} days of predicted symptom history based on weather data and your conditions.",
+      "failed": "Generation failed",
+      "failedDesc": "Could not fetch historical weather data. Please try again.",
+      "note": "Note: This creates predicted data based on weather patterns and medical research. It's a starting point for analysis - your actual symptoms may vary."
+    },
+    "helpLink": "Help & Guide",
+    "saveProfile": "Save Profile"
+  },
+
+  "help": {
+    "title": "Help & Guide",
+    "subtitle": "Everything you need to get the most from WeatherFlare.",
+    "gettingStarted": "Getting started",
+    "replayWalkthrough": "Replay the welcome walkthrough",
+    "understandingData": "Understanding your data",
+    "dataPrivacy": "WeatherFlare stores all your health data in your browser's local storage — it never leaves your device unless you explicitly opt in to anonymous research. The Dashboard calculates every insight locally on your phone or computer.",
+    "pressureWind": "Pressure & wind",
+    "pressureWindDesc": "Barometric pressure changes and wind speed can trigger pain in conditions like EDS, fibromyalgia, and migraine.",
+    "humidityTitle": "Humidity",
+    "humidityDesc": "High humidity can worsen joint stiffness, breathing difficulty, and fatigue — particularly for people with asthma or arthritis.",
+    "temperatureTitle": "Temperature",
+    "temperatureDesc": "Rapid temperature swings — especially overnight — are among the strongest weather triggers identified by the Cloudy with a Chance of Pain study.",
+    "uvPollenTitle": "UV & pollen",
+    "uvPollenDesc": "UV index matters if you take photosensitising medication. Pollen data comes from government monitoring stations near your location.",
+    "faq": "Frequently asked questions",
+    "glossary": "Glossary",
+    "troubleshooting": "Troubleshooting",
+    "privacyContact": "Privacy & contact",
+    "privacyIntro": "WeatherFlare is built with privacy at its core. Your health data stays on your device. You can export, delete, or withdraw consent at any time from",
+    "privacyControls": "Privacy Controls",
+    "readPrivacy": "Read our full Privacy Notice",
+    "readTerms": "Terms of Service",
+    "readAccessibility": "Accessibility Statement",
+    "contactTitle": "Get in touch",
+    "contactBody": "Found a bug, have a suggestion, or need help? Email us at",
+    "contactPrivacy": "For privacy-specific queries:",
+    "features": {
+      "track": { "title": "Track your day", "body": "Tap Track each day to record your mood, symptoms, and pain locations on the body map. The more days you log, the more accurate your insights become." },
+      "sleep": { "title": "Log your sleep", "body": "Record bedtime, wake time, and overnight disruptions each morning. WeatherFlare links your sleep quality to overnight weather changes." },
+      "analytics": { "title": "View your analytics", "body": "After a few days of logging, your Dashboard shows mood trends, symptom frequency, and weather correlations — all from your real data." },
+      "healthMap": { "title": "Explore the Health Map", "body": "A live map of air quality, flu activity, and pollen levels near you, drawn from government sensors and citizen-science networks." },
+      "journey": { "title": "Plan a journey", "body": "Search any destination and get a health-impact forecast based on your personal condition profile before you travel." }
+    },
+    "faqItems": {
+      "account": { "q": "Do I need to create an account?", "a": "No. WeatherFlare has no account system. Your data stays on your device in local storage." },
+      "abroad": { "q": "Can I use WeatherFlare while travelling abroad?", "a": "Yes. The Journey Guide lets you search any location worldwide and see a health-impact forecast based on your condition profile. Weather, air quality, and UV data are available globally via Open-Meteo." },
+      "howManyDays": { "q": "How many days of tracking do I need before I see patterns?", "a": "You'll start seeing basic trends after about 7 days. For statistically meaningful weather correlations, 30 days is a good target. The more data you log, the sharper your insights become." },
+      "clearData": { "q": "What happens if I clear my browser data?", "a": "Because everything is stored in local storage, clearing browser data will erase your logs. Use the \"Download my data\" option in Profile → Privacy Controls to export a JSON backup first." },
+      "dataSent": { "q": "Is my health data sent anywhere?", "a": "Your symptom logs, mood, sleep, and body-map entries never leave your device. The only data sent over the network is your approximate location (rounded to ~1 km) to fetch weather and air-quality readings. If you opt in to anonymous analytics or research, only non-identifiable summaries are shared — never raw health logs." },
+      "generateHistory": { "q": "What is the 'Generate History' feature in my Profile?", "a": "It creates predicted symptom history based on real past weather data from your area and published research (the Cloudy with a Chance of Pain study). It's a starting point for analysis — your actual symptoms may differ." },
+      "healthScore": { "q": "How is the health score calculated?", "a": "The health score on the home page combines current weather factors (temperature, humidity, pressure, UV, wind, air quality) weighted against your medical conditions. Each factor is rated green, amber, or red, and the worst-performing factor determines the overall score — so a single bad reading will pull your score down." },
+      "conditions": { "q": "Which conditions does WeatherFlare support?", "a": "Built-in profiles exist for asthma, migraine, Ehlers-Danlos Syndrome (EDS), fibromyalgia, seasonal affective disorder (SAD), and pollen allergies. You can also add any custom condition — the general tracking and weather correlation features work for all of them." },
+      "multiDevice": { "q": "Can I use WeatherFlare on more than one device?", "a": "Currently there's no cloud sync — your data lives on whichever device you use. Exporting your data as JSON and importing it on another device is possible via Privacy Controls." }
+    },
+    "glossaryItems": {
+      "barometric": { "term": "Barometric pressure", "def": "The weight of the atmosphere pressing down on the earth's surface, measured in hectopascals (hPa). Rapid drops are linked to increased pain in many chronic conditions." },
+      "aqi": { "term": "AQI (Air Quality Index)", "def": "A standardised scale from 0 to 500+ measuring how polluted the air is. Higher numbers mean worse air quality and greater health risk, especially for respiratory conditions." },
+      "uv": { "term": "UV Index", "def": "A scale from 0 to 11+ indicating the strength of ultraviolet radiation from the sun. Important for anyone taking photosensitising medications." },
+      "feelsLike": { "term": "Feels-like temperature", "def": "A calculated temperature that accounts for wind chill and humidity, reflecting how the temperature actually feels on your skin." },
+      "pm25": { "term": "PM2.5", "def": "Fine particulate matter less than 2.5 micrometres in diameter. These tiny particles can penetrate deep into the lungs and are a key component of air quality monitoring." }
+    },
+    "troubleshootItems": {
+      "location": { "q": "The app says 'Location not available'", "a": "Make sure you've allowed location access in your browser or device settings. On iOS, you may need to enable location for Safari specifically in Settings → Privacy → Location Services. You can also search for your location manually in Profile → Location Settings." },
+      "weather": { "q": "Weather data isn't loading", "a": "Check your internet connection. Weather data is fetched from Open-Meteo and PurpleAir — if either service is temporarily unavailable, the app will show cached data or a loading state. Try pulling to refresh after a few minutes." },
+      "noInsights": { "q": "My dashboard shows no insights", "a": "The dashboard needs at least a few days of tracking data before it can calculate trends and correlations. Keep logging daily — you'll start seeing patterns after about 7 entries." },
+      "blankMap": { "q": "The Health Map is blank", "a": "The map tiles load from OpenStreetMap, and sensor overlays come from PurpleAir and government APIs. If the map appears blank, it's likely a temporary network issue. Try reloading the page." }
+    }
+  },
+
+  "sleep": {
+    "title": "Sleep Log",
+    "subtitle": "Track your sleep and overnight conditions",
+    "bedtime": "Bedtime",
+    "wakeTime": "Wake Time",
+    "sleepQuality": "Sleep Quality",
+    "sleepDuration": "Sleep Duration",
+    "nightWakeUps": "Night Wake-Ups",
+    "wakeUpReasons": "Wake-Up Reasons",
+    "overnightConditions": "Overnight Conditions",
+    "save": "Save Sleep Entry",
+    "saved": "Sleep entry saved!",
+    "hours": "hours",
+    "minutes": "minutes"
+  },
+
+  "tracking": {
+    "title": "Track How You Feel",
+    "subtitle": "Log your symptoms and mood",
+    "mood": "How are you feeling today?",
+    "symptoms": "Symptoms",
+    "bodyMap": "Body Map",
+    "severity": "Severity",
+    "notes": "Notes",
+    "save": "Save Entry",
+    "saved": "Entry saved!",
+    "moodLevels": {
+      "great": "Great",
+      "good": "Good",
+      "okay": "Okay",
+      "bad": "Bad",
+      "awful": "Awful"
+    }
+  },
+
+  "dashboard": {
+    "title": "Your Analytics",
+    "subtitle": "Insights from your tracking data",
+    "moodTrends": "Mood Trends",
+    "symptomFrequency": "Symptom Frequency",
+    "weatherCorrelation": "Weather Correlations",
+    "sleepInsights": "Sleep Insights",
+    "noDataYet": "No data yet",
+    "noDataDesc": "Start tracking daily to see your analytics. You'll need at least a few days of data.",
+    "periodWeek": "Week",
+    "periodMonth": "Month",
+    "period3Months": "3 Months",
+    "periodAll": "All"
+  },
+
+  "journey": {
+    "title": "Journey Guide",
+    "subtitle": "Check health conditions at your destination",
+    "searchPlaceholder": "Search for a destination...",
+    "addStop": "Add a stop",
+    "checkConditions": "Check Conditions",
+    "results": "Results"
+  },
+
+  "healthMap": {
+    "title": "Health Map",
+    "layers": "Map Layers",
+    "airQuality": "Air Quality",
+    "fluActivity": "Flu Activity",
+    "pollen": "Pollen"
+  },
+
+  "privacy": {
+    "title": "Privacy Notice",
+    "version": "Version {{version}} · Last updated {{date}}"
+  },
+
+  "language": {
+    "title": "Language",
+    "selectLanguage": "Select language",
+    "current": "Current language"
+  }
+}

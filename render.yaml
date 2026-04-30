@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: weatherflare
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_PIN
+        sync: false  # Set manually in Render dashboard
+      - key: VAPID_PUBLIC_KEY
+        value: BPVDkbtvoi1K8-kO-OMFNc0hrv8mfHrtjSsHxfcPy3hW7JrruYY123YmLOEiZJCR2y8DKFq2oDQhLP3C_Jf0P8E
+      - key: VAPID_PRIVATE_KEY
+        sync: false  # Set manually in Render dashboard
+      - key: VAPID_EMAIL
+        value: mailto:daverichtor@gmail.com
+      # Optional API keys — app works without them using free Open-Meteo
+      - key: OPENMETEO_API_KEY
+        sync: false
+      - key: PURPLEAIR_API_KEY
+        sync: false
+      - key: METOFFICE_API_KEY
+        sync: false

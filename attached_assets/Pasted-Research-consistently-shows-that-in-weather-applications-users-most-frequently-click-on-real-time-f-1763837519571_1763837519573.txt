@@ -1,0 +1,51 @@
+Research consistently shows that in weather applications, users most frequently click on real-time forecast features, radar/maps, and severe weather alerts. Below is a synthesis of the main research findings, supported by direct source links for verification and further reading at the end.
+
+### Most-Clicked Features and User Behavior
+
+- Users overwhelmingly prioritize current conditions, hourly and daily forecasts, and radar or precipitation maps, because these allow them to plan their daily activities and immediate needs[1][4][9][10].
+- Engagement peaks significantly during weather events—such as storms, heavy rain, or high pollen seasons—when users need updates and real-time notifications about possible disruptions or threats[1][10].
+- Severe weather alerts and push notifications (including government advisories) are major drivers of repeat visits and higher engagement, as people seek information about personal safety and preparedness[11][1][4][12].
+- Design factors that emphasize clarity, accessibility, and easy navigation (like prominently displayed forecast data and large, tappable buttons) improve click rates and overall app satisfaction, which is especially important for users with specific accessibility requirements[2][6].
+
+### Research Methodologies and Usability Insights
+
+- Studies use methods such as app analytics, motivation modeling (Q methodology), and large-scale surveys to understand which app elements get the most attention[4][1].
+- Motivations center around practicality: users are most satisfied when apps quickly provide reliable, easy-to-interpret weather data, and trust is increased when apps are consistent and perceived as accurate[3][13].
+- AI capabilities and personalized alerts can further boost user retention, while failure to offer needed features may prompt users to switch apps or seek alternatives[11][2].
+
+### Accessibility and Personalization
+
+- Users with accessibility needs—such as those who benefit from clear layouts or alternative visual schemes—engage more with apps designed with diverse usability in mind[2][6].
+- Personalized alerts (e.g., tailored to commutes or health needs) are often interacted with more frequently than generic notifications[11][1].
+
+***
+
+### Source Links
+
+- Understanding Public Usage of Weather Apps Article: http://nwafiles.nwas.org/jom/articles/2023/2023_JOM11/2023-JOM11.pdf  
+- Describing Characteristics of Weather App Users Through Q Methodology: https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=10450&context=etd  
+- Weather Apps: Find the Most Accurate Forecast - Screen Skills: https://screenskills.substack.com/p/weather-apps-find-the-most-accurate  
+- Inclement Weather Patterns Impact Weather App User Stickiness: https://sensortower.com/blog/inclement-weather-patterns-impact-weather-app-user-stickiness  
+- The Weather Channel increased app engagement by 30: https://www.ngrow.ai/blog/the-weather-channel-increased-app-engagement-by-30-and-user-retention-by-50  
+- 1Weather, Top-rated U.S. Weather App, Scales Mobile Analytics Case Study: https://www.moengage.com/casestudy/1weather-analytics-case-study/  
+- A Behavioral Study Using UTAUT2 and Trust: https://www.sciencedirect.com/science/article/pii/S1877050925026754  
+- Mobile weather apps or the illusion of certainty - Zabini: https://rmets.onlinelibrary.wiley.com/doi/10.1002/met.1589  
+- Users' Perceptions of Smartphone Weather Applications' Designs: https://nottingham-repository.worktribe.com/OutputFile/2363143  
+- That's not what my app says: Perceptions of accuracy: https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/met.2205  
+
+Let me know if you need a summary of any individual source, or direct quotes/excerpts from specific studies.
+
+Sources
+[1] Understanding Public Usage of Weather Apps Article http://nwafiles.nwas.org/jom/articles/2023/2023_JOM11/2023-JOM11.pdf
+[2] A Behavioral Study Using UTAUT2 and Trust https://www.sciencedirect.com/science/article/pii/S1877050925026754
+[3] That's not what my app says: Perceptions of accuracy ... https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/met.2205
+[4] Describing Characteristics of Weather App Users Through ... https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=10450&context=etd
+[5] A Walk in the Park? Examining the Impact of App-Based ... https://pmc.ncbi.nlm.nih.gov/articles/PMC8392799/
+[6] Users' Perceptions of Smartphone Weather Applications' ... https://nottingham-repository.worktribe.com/OutputFile/2363143
+[7] How Effective is Weather-Based Marketing? 4 Case ... https://www.weatherads.io/blog/how-effective-is-weather-based-marketing-4-case-studies-with-roi-stats
+[8] Mobile App Usage and Adoption Through the Lens of ... https://www.tandfonline.com/doi/full/10.1080/10447318.2025.2531289
+[9] Weather Apps: Find the Most Accurate Forecast - Screen Skills https://screenskills.substack.com/p/weather-apps-find-the-most-accurate
+[10] Inclement Weather Patterns Impact Weather App User ... https://sensortower.com/blog/inclement-weather-patterns-impact-weather-app-user-stickiness
+[11] The Weather Channel increased app engagement by 30 ... https://www.ngrow.ai/blog/the-weather-channel-increased-app-engagement-by-30-and-user-retention-by-50
+[12] 1Weather, Top-rated U.S. Weather App, Scales Mobile ... https://www.moengage.com/casestudy/1weather-analytics-case-study/
+[13] Mobile weather apps or the illusion of certainty - Zabini - 2016 https://rmets.onlinelibrary.wiley.com/doi/10.1002/met.1589

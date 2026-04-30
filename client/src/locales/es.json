@@ -1,0 +1,406 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "continue": "Continuar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "skip": "Omitir",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Añadir",
+    "close": "Cerrar",
+    "yes": "Sí",
+    "no": "No",
+    "ok": "Aceptar",
+    "error": "Error",
+    "success": "Éxito",
+    "search": "Buscar",
+    "noData": "No hay datos disponibles",
+    "retry": "Reintentar",
+    "letsGo": "¡Empecemos!",
+    "getStarted": "Comenzar"
+  },
+
+  "nav": {
+    "home": "Inicio",
+    "track": "Registro",
+    "sleep": "Sueño",
+    "analytics": "Análisis",
+    "journey": "Viaje",
+    "healthMap": "Mapa de Salud",
+    "profile": "Perfil"
+  },
+
+  "consent": {
+    "age": {
+      "title": "Bienvenido/a a WeatherFlare",
+      "body": "Antes de comenzar, necesitamos verificar que tiene 18 años o más. WeatherFlare no está diseñada para menores de edad en esta etapa.",
+      "label": "Año de nacimiento",
+      "tooYoung": "Lo sentimos — WeatherFlare es solo para personas de 18 años o más en este momento."
+    },
+    "notice": {
+      "title": "Un aviso rápido",
+      "body1": "WeatherFlare le ayuda a ver cómo el clima y la calidad del aire podrían estar afectando cómo se siente. Es una aplicación de <strong>bienestar</strong> — no un dispositivo médico — por lo que no diagnostica nada y no debe usarla en lugar de un médico.",
+      "body2": "Todo lo que registre permanece en <strong>este dispositivo</strong> a menos que elija lo contrario en las siguientes pantallas.",
+      "links": "Puede leer nuestro <privacy>Aviso de Privacidad</privacy> y los <terms>Términos</terms> en cualquier momento.",
+      "accept": "Entiendo — continuar"
+    },
+    "analytics": {
+      "title": "¿Nos ayuda a mejorar la aplicación?",
+      "body": "Nos gustaría contar cuántas personas usan cada función — sin ver quién es usted ni qué registró. Sin datos de salud, sin ubicación precisa, sin correo electrónico.",
+      "note": "Puede cambiar esto en cualquier momento en Perfil → Privacidad.",
+      "optIn": "Sí, compartir estadísticas de uso anónimas",
+      "optOut": "No, no compartir nada"
+    },
+    "research": {
+      "title": "¿Nos ayuda a demostrar que esto funciona?",
+      "body1": "Una vez por semana, WeatherFlare puede enviarnos solo los números resumidos calculados en su teléfono — como \"la presión atmosférica coincidió con mis síntomas el 64% de las veces\" — para que podamos demostrar que la aplicación realmente ayuda.",
+      "body2": "Sus registros sin procesar nunca salen de su teléfono. Puede dejar de contribuir, o pedirnos que eliminemos lo que ya haya enviado, en cualquier momento.",
+      "optIn": "Sí, me gustaría ayudar",
+      "optOut": "No, gracias"
+    }
+  },
+
+  "walkthrough": {
+    "skipLabel": "Omitir recorrido",
+    "prevLabel": "Paso anterior",
+    "nextLabel": "Siguiente paso",
+    "finishLabel": "Finalizar recorrido y comenzar a usar la aplicación",
+    "stepOf": "Paso {{current}} de {{total}}",
+    "steps": {
+      "welcome": {
+        "title": "Bienvenido/a a WeatherFlare",
+        "body": "Registre cómo el clima afecta su salud — diseñada para personas que viven con enfermedades crónicas como SED, fibromialgia, asma y migraña.",
+        "detail": "Registre cómo se siente cada día, y WeatherFlare comenzará a encontrar patrones entre sus síntomas y el clima a su alrededor."
+      },
+      "tracking": {
+        "title": "Registro Diario",
+        "body": "Toque Registro cada día para anotar su estado de ánimo, síntomas y dónde le duele.",
+        "detail": "El mapa corporal le permite señalar las áreas afectadas. Cuantos más días registre, más precisos serán sus patrones."
+      },
+      "sleep": {
+        "title": "Registro de Sueño",
+        "body": "Registre su hora de acostarse, hora de despertar y calidad de sueño cada mañana.",
+        "detail": "WeatherFlare vincula su sueño con las condiciones climáticas nocturnas — presión barométrica, cambios de temperatura y humedad — para que pueda ver qué está alterando su descanso."
+      },
+      "analytics": {
+        "title": "Sus Análisis",
+        "body": "Después de unos días de registro, su Panel se llena de información útil.",
+        "detail": "Vea tendencias de ánimo, frecuencia de síntomas, correlaciones climáticas y qué condiciones le afectan más — todo calculado a partir de sus datos reales."
+      },
+      "healthMap": {
+        "title": "Mapa de Salud",
+        "body": "Un mapa en vivo que muestra la calidad del aire, actividad gripal y niveles de polen cerca de usted.",
+        "detail": "Usa datos reales de sensores gubernamentales, redes de ciencia ciudadana y agencias de salud pública — no estimaciones."
+      },
+      "journey": {
+        "title": "Guía de Viaje",
+        "body": "¿Planea un viaje? Consulte cómo el clima en su destino podría afectar sus síntomas.",
+        "detail": "Busque cualquier ubicación y obtenga un pronóstico de impacto en la salud basado en su perfil personal de condiciones."
+      }
+    }
+  },
+
+  "home": {
+    "updateLocation": "Actualizar Ubicación",
+    "detecting": "Detectando...",
+    "help": "Ayuda",
+    "enableLocation": "Activar Ubicación",
+    "loadingWeather": "Cargando datos meteorológicos...",
+    "locationRequired": "Ubicación Requerida",
+    "locationRequiredBody": "Weather Flare necesita su ubicación para mostrar datos meteorológicos y recomendaciones de salud.",
+    "enableGps": "Activar Ubicación GPS",
+    "detectingLocation": "Detectando Ubicación...",
+    "noWeatherData": "No hay datos meteorológicos disponibles",
+    "welcome": {
+      "title": "Bienvenido/a a Weather Flare",
+      "body": "Registre cómo el clima afecta su salud. Esta aplicación le muestra qué factores ambientales (temperatura, humedad, presión, calidad del aire) podrían estar provocando sus síntomas.",
+      "green": "Verde = Buenas condiciones",
+      "yellow": "Amarillo = Precaución",
+      "red": "Triángulo rojo = Condiciones difíciles"
+    },
+    "legend": {
+      "title": "Cómo Interpretar la Pantalla",
+      "trafficLight": "Sistema de Semáforo",
+      "greenCircle": "Círculo Verde",
+      "greenDesc": "Seguro - buenas condiciones para usted",
+      "yellowSquare": "Cuadrado Amarillo",
+      "yellowDesc": "Moderado - tenga precaución",
+      "redTriangle": "Triángulo Rojo",
+      "redDesc": "Difícil - las condiciones pueden afectarle",
+      "mainCircle": "Círculo Principal",
+      "mainCircleDesc": "El círculo grande muestra qué factores están en su peor nivel. El color del anillo refleja sus condiciones generales (verde = buen día, amarillo = moderado, rojo = día difícil).",
+      "icons": "Iconos"
+    },
+    "sections": {
+      "tempPressure": "Temperatura y Presión",
+      "primaryConditions": "Condiciones Principales",
+      "primaryDesc": "La humedad alta afecta la respiración; el viento y los rayos UV pueden empeorar los síntomas",
+      "additionalConditions": "Condiciones Adicionales",
+      "additionalDesc": "La lluvia, las nubes y la luz del día afectan el estado de ánimo y los niveles de energía",
+      "airQuality": "Calidad del Aire",
+      "airQualityDesc": "La mala calidad del aire puede provocar asma y síntomas respiratorios"
+    },
+    "metrics": {
+      "temperature": "Temperatura",
+      "pressure": "Presión",
+      "feelsLike": "Sensación Térmica",
+      "windChill": "Sensación de Frío",
+      "humidity": "Humedad",
+      "wind": "Viento",
+      "uvIndex": "Índice UV",
+      "rain": "Lluvia",
+      "clouds": "Nubes",
+      "daylight": "Luz del Día",
+      "pm25": "PM2.5",
+      "pm10": "PM10",
+      "ozone": "Ozono",
+      "no2": "NO₂"
+    },
+    "pressureHigh": "Excelentes condiciones — la alta presión generalmente significa un buen día para estar activo/a",
+    "pressureLow": "La baja presión puede provocar dolor articular y migrañas — tómelo con calma",
+    "pressureStable": "Condiciones estables hoy",
+    "vitaminD": "Consejo de Salud del Reino Unido: Con luz solar limitada, considere tomar suplementos de vitamina D (10 microgramos diarios recomendados por el NHS).",
+    "showThresholds": "Mostrar Guía de Umbrales de Salud",
+    "hideThresholds": "Ocultar Guía de Umbrales de Salud",
+    "thresholdsTitle": "Qué Significa el Clima Para Su Salud",
+    "mainConcerns": "Principales Preocupaciones Hoy",
+    "whatYouCanDo": "Qué Puede Hacer",
+    "daylightInfo": "Información de Luz del Día (TAE)",
+    "daylightHours": "Hoy tiene {{hours}} horas de luz del día",
+    "lowDaylightTip": "Poca luz del día puede afectar el ánimo — considere la terapia de luz o iluminación interior brillante",
+    "sunrise": "Amanecer",
+    "sunset": "Atardecer",
+    "remember": "Recuerde: Estas son pautas médicas generales. A medida que registre sus síntomas, Weather Flare aprenderá qué desencadena SUS condiciones específicas y le dará avisos personalizados."
+  },
+
+  "profile": {
+    "title": "Perfil y Configuración",
+    "subtitle": "Gestione su perfil de salud y medicamentos",
+    "personalInfo": "Información Personal",
+    "ageRange": "Rango de Edad",
+    "selectAgeRange": "Seleccione rango de edad",
+    "gender": "Género",
+    "selectGender": "Seleccione género",
+    "skinTone": "Tono de Piel (para sensibilidad UV)",
+    "selectSkinTone": "Seleccione tono de piel",
+    "genderOptions": {
+      "male": "Masculino",
+      "female": "Femenino",
+      "nonBinary": "No binario",
+      "preferNot": "Prefiero no decirlo"
+    },
+    "medications": {
+      "title": "Mis Medicamentos",
+      "empty": "Aún no se han añadido medicamentos. Haga clic en \"Añadir Medicamento\" para comenzar.",
+      "add": "Añadir Medicamento",
+      "edit": "Editar Medicamento",
+      "name": "Nombre del Medicamento",
+      "namePlaceholder": "ej., Ibuprofeno",
+      "dosage": "Dosis",
+      "dosagePlaceholder": "ej., 200 mg",
+      "frequency": "Frecuencia",
+      "frequencyPlaceholder": "ej., Dos veces al día",
+      "linkedConditions": "Condiciones Asociadas",
+      "photosensitivity": "Advertencia de fotosensibilidad (aumenta la sensibilidad al sol)",
+      "notes": "Notas",
+      "notesPlaceholder": "Notas opcionales sobre este medicamento...",
+      "nameRequired": "Nombre requerido",
+      "nameRequiredDesc": "Por favor, introduzca un nombre de medicamento",
+      "saved": "¡Perfil guardado!",
+      "savedDesc": "Su información de perfil ha sido actualizada",
+      "medicationAdded": "¡Medicamento añadido!",
+      "medicationUpdated": "¡Medicamento actualizado!",
+      "medicationDeleted": "Medicamento eliminado",
+      "confirmDelete": "¿Está seguro/a de que desea eliminar este medicamento?"
+    },
+    "conditions": {
+      "title": "Condiciones Médicas",
+      "quickAdd": "Añadir Rápidamente Condiciones Comunes",
+      "selectCondition": "Seleccione una condición",
+      "customAdd": "O Añadir Condición Personalizada",
+      "customPlaceholder": "Introduzca el nombre de la condición (ej., Artritis, POTS, etc.)",
+      "asthma": "Asma",
+      "migraine": "Migraña",
+      "eds": "Síndrome de Ehlers-Danlos",
+      "fibromyalgia": "Fibromialgia",
+      "sad": "Trastorno Afectivo Estacional (TAE)",
+      "pollenAllergy": "Alergia al Polen / Rinitis Alérgica",
+      "general": "Seguimiento General de Salud"
+    },
+    "location": {
+      "title": "Configuración de Ubicación",
+      "current": "Actual",
+      "notSet": "No configurada",
+      "searchLabel": "Buscar una ubicación",
+      "searchPlaceholder": "Introduzca el nombre de la ciudad (ej., Madrid, Barcelona, Sevilla)",
+      "or": "O",
+      "useGps": "Usar Ubicación GPS",
+      "requestingGps": "Solicitando GPS...",
+      "requestingGpsDesc": "Por favor, permita el acceso a la ubicación si se le solicita",
+      "updated": "¡Ubicación actualizada!",
+      "setTo": "Configurada como {{name}}",
+      "notFound": "Ubicación no encontrada",
+      "notFoundDesc": "Por favor, intente con un término de búsqueda diferente",
+      "searchError": "Error al buscar la ubicación"
+    },
+    "generateHistory": {
+      "title": "Generar Historial",
+      "body": "Cree un historial de síntomas predicho basado en datos meteorológicos reales de su ubicación. Utiliza investigaciones del estudio \"Cloudy with a Chance of Pain\" para predecir cómo el clima habría afectado sus condiciones.",
+      "usingLocation": "Usando ubicación: {{lat}}°, {{lon}}°",
+      "locationNeeded": "Ubicación no disponible - por favor permita el acceso a la ubicación",
+      "timePeriod": "Período de Tiempo",
+      "months": "{{count}} Meses",
+      "conditionsNeeded": "Añada al menos una condición médica arriba para generar el historial.",
+      "generate": "Generar {{months}} Meses de Historial Predicho",
+      "complete": "¡Completado!",
+      "created": "¡Historial generado!",
+      "createdDesc": "Se crearon {{count}} días de historial de síntomas predicho basado en datos meteorológicos y sus condiciones.",
+      "failed": "Error en la generación",
+      "failedDesc": "No se pudieron obtener los datos meteorológicos históricos. Por favor, inténtelo de nuevo.",
+      "note": "Nota: Esto crea datos predichos basados en patrones climáticos e investigación médica. Es un punto de partida para el análisis - sus síntomas reales pueden variar."
+    },
+    "helpLink": "Ayuda y Guía",
+    "saveProfile": "Guardar Perfil"
+  },
+
+  "help": {
+    "title": "Ayuda y Guía",
+    "subtitle": "Todo lo que necesita para aprovechar al máximo WeatherFlare.",
+    "gettingStarted": "Primeros pasos",
+    "replayWalkthrough": "Repetir el recorrido de bienvenida",
+    "understandingData": "Cómo entender sus datos",
+    "dataPrivacy": "WeatherFlare almacena todos sus datos de salud en el almacenamiento local de su navegador — nunca salen de su dispositivo a menos que opte explícitamente por la investigación anónima. El Panel calcula cada análisis localmente en su teléfono u ordenador.",
+    "pressureWind": "Presión y viento",
+    "pressureWindDesc": "Los cambios en la presión barométrica y la velocidad del viento pueden provocar dolor en condiciones como SED, fibromialgia y migraña.",
+    "humidityTitle": "Humedad",
+    "humidityDesc": "La humedad alta puede empeorar la rigidez articular, la dificultad respiratoria y la fatiga — especialmente en personas con asma o artritis.",
+    "temperatureTitle": "Temperatura",
+    "temperatureDesc": "Los cambios rápidos de temperatura — especialmente durante la noche — se encuentran entre los desencadenantes climáticos más fuertes identificados por el estudio Cloudy with a Chance of Pain.",
+    "uvPollenTitle": "UV y polen",
+    "uvPollenDesc": "El índice UV es importante si toma medicamentos fotosensibilizantes. Los datos de polen provienen de estaciones de monitoreo gubernamentales cerca de su ubicación.",
+    "faq": "Preguntas frecuentes",
+    "glossary": "Glosario",
+    "troubleshooting": "Solución de problemas",
+    "privacyContact": "Privacidad y contacto",
+    "privacyIntro": "WeatherFlare está diseñada con la privacidad como prioridad. Sus datos de salud permanecen en su dispositivo. Puede exportar, eliminar o retirar su consentimiento en cualquier momento desde",
+    "privacyControls": "Controles de Privacidad",
+    "readPrivacy": "Leer nuestro Aviso de Privacidad completo",
+    "readTerms": "Términos de Servicio",
+    "readAccessibility": "Declaración de Accesibilidad",
+    "contactTitle": "Contáctenos",
+    "contactBody": "¿Encontró un error, tiene una sugerencia o necesita ayuda? Envíenos un correo electrónico a",
+    "contactPrivacy": "Para consultas relacionadas con la privacidad:",
+    "features": {
+      "track": { "title": "Registre su día", "body": "Toque Registro cada día para anotar su estado de ánimo, síntomas y ubicaciones de dolor en el mapa corporal. Cuantos más días registre, más precisos serán sus análisis." },
+      "sleep": { "title": "Registre su sueño", "body": "Anote la hora de acostarse, la hora de despertar y las interrupciones nocturnas cada mañana. WeatherFlare vincula la calidad de su sueño con los cambios climáticos nocturnos." },
+      "analytics": { "title": "Vea sus análisis", "body": "Después de unos días de registro, su Panel muestra tendencias de ánimo, frecuencia de síntomas y correlaciones climáticas — todo a partir de sus datos reales." },
+      "healthMap": { "title": "Explore el Mapa de Salud", "body": "Un mapa en vivo de calidad del aire, actividad gripal y niveles de polen cerca de usted, obtenidos de sensores gubernamentales y redes de ciencia ciudadana." },
+      "journey": { "title": "Planifique un viaje", "body": "Busque cualquier destino y obtenga un pronóstico de impacto en la salud basado en su perfil personal de condiciones antes de viajar." }
+    },
+    "faqItems": {
+      "account": { "q": "¿Necesito crear una cuenta?", "a": "No. WeatherFlare no tiene sistema de cuentas. Sus datos permanecen en su dispositivo en el almacenamiento local." },
+      "abroad": { "q": "¿Puedo usar WeatherFlare mientras viajo al extranjero?", "a": "Sí. La Guía de Viaje le permite buscar cualquier ubicación en el mundo y ver un pronóstico de impacto en la salud basado en su perfil de condiciones. Los datos de clima, calidad del aire y UV están disponibles a nivel mundial a través de Open-Meteo." },
+      "howManyDays": { "q": "¿Cuántos días de registro necesito antes de ver patrones?", "a": "Comenzará a ver tendencias básicas después de unos 7 días. Para correlaciones climáticas estadísticamente significativas, 30 días es un buen objetivo. Cuantos más datos registre, más precisos serán sus análisis." },
+      "clearData": { "q": "¿Qué pasa si borro los datos de mi navegador?", "a": "Como todo se almacena en el almacenamiento local, borrar los datos del navegador eliminará sus registros. Use la opción \"Descargar mis datos\" en Perfil → Controles de Privacidad para exportar una copia de seguridad en JSON primero." },
+      "dataSent": { "q": "¿Se envían mis datos de salud a algún lugar?", "a": "Sus registros de síntomas, estado de ánimo, sueño y entradas del mapa corporal nunca salen de su dispositivo. Los únicos datos enviados por la red son su ubicación aproximada (redondeada a ~1 km) para obtener lecturas meteorológicas y de calidad del aire. Si opta por los análisis anónimos o la investigación, solo se comparten resúmenes no identificables — nunca registros de salud sin procesar." },
+      "generateHistory": { "q": "¿Qué es la función 'Generar Historial' en mi Perfil?", "a": "Crea un historial de síntomas predicho basado en datos meteorológicos reales del pasado de su zona e investigación publicada (el estudio Cloudy with a Chance of Pain). Es un punto de partida para el análisis — sus síntomas reales pueden diferir." },
+      "healthScore": { "q": "¿Cómo se calcula la puntuación de salud?", "a": "La puntuación de salud en la página de inicio combina los factores climáticos actuales (temperatura, humedad, presión, UV, viento, calidad del aire) ponderados según sus condiciones médicas. Cada factor se clasifica como verde, ámbar o rojo, y el factor con peor rendimiento determina la puntuación general — por lo que una sola lectura mala bajará su puntuación." },
+      "conditions": { "q": "¿Qué condiciones admite WeatherFlare?", "a": "Existen perfiles integrados para asma, migraña, Síndrome de Ehlers-Danlos (SED), fibromialgia, trastorno afectivo estacional (TAE) y alergias al polen. También puede añadir cualquier condición personalizada — las funciones de seguimiento general y correlación climática funcionan para todas ellas." },
+      "multiDevice": { "q": "¿Puedo usar WeatherFlare en más de un dispositivo?", "a": "Actualmente no hay sincronización en la nube — sus datos residen en el dispositivo que utilice. Es posible exportar sus datos como JSON e importarlos en otro dispositivo a través de Controles de Privacidad." }
+    },
+    "glossaryItems": {
+      "barometric": { "term": "Presión barométrica", "def": "El peso de la atmósfera presionando sobre la superficie terrestre, medido en hectopascales (hPa). Las caídas rápidas están asociadas con un aumento del dolor en muchas enfermedades crónicas." },
+      "aqi": { "term": "ICA (Índice de Calidad del Aire)", "def": "Una escala estandarizada de 0 a 500+ que mide cuán contaminado está el aire. Números más altos significan peor calidad del aire y mayor riesgo para la salud, especialmente para enfermedades respiratorias." },
+      "uv": { "term": "Índice UV", "def": "Una escala de 0 a 11+ que indica la intensidad de la radiación ultravioleta del sol. Importante para cualquier persona que tome medicamentos fotosensibilizantes." },
+      "feelsLike": { "term": "Sensación térmica", "def": "Una temperatura calculada que tiene en cuenta el efecto del viento y la humedad, reflejando cómo se siente realmente la temperatura en la piel." },
+      "pm25": { "term": "PM2.5", "def": "Material particulado fino de menos de 2,5 micrómetros de diámetro. Estas partículas diminutas pueden penetrar profundamente en los pulmones y son un componente clave del monitoreo de la calidad del aire." }
+    },
+    "troubleshootItems": {
+      "location": { "q": "La aplicación dice 'Ubicación no disponible'", "a": "Asegúrese de haber permitido el acceso a la ubicación en la configuración de su navegador o dispositivo. En iOS, es posible que necesite activar la ubicación para Safari específicamente en Ajustes → Privacidad → Servicios de Ubicación. También puede buscar su ubicación manualmente en Perfil → Configuración de Ubicación." },
+      "weather": { "q": "Los datos meteorológicos no se cargan", "a": "Verifique su conexión a internet. Los datos meteorológicos se obtienen de Open-Meteo y PurpleAir — si alguno de los servicios no está disponible temporalmente, la aplicación mostrará datos en caché o un estado de carga. Intente actualizar después de unos minutos." },
+      "noInsights": { "q": "Mi panel no muestra análisis", "a": "El panel necesita al menos unos días de datos de registro antes de poder calcular tendencias y correlaciones. Siga registrando a diario — comenzará a ver patrones después de unas 7 entradas." },
+      "blankMap": { "q": "El Mapa de Salud está en blanco", "a": "Los mosaicos del mapa se cargan desde OpenStreetMap, y las capas de sensores provienen de PurpleAir y APIs gubernamentales. Si el mapa aparece en blanco, es probable que sea un problema temporal de red. Intente recargar la página." }
+    }
+  },
+
+  "sleep": {
+    "title": "Registro de Sueño",
+    "subtitle": "Registre su sueño y las condiciones nocturnas",
+    "bedtime": "Hora de Acostarse",
+    "wakeTime": "Hora de Despertar",
+    "sleepQuality": "Calidad del Sueño",
+    "sleepDuration": "Duración del Sueño",
+    "nightWakeUps": "Despertares Nocturnos",
+    "wakeUpReasons": "Razones de los Despertares",
+    "overnightConditions": "Condiciones Nocturnas",
+    "save": "Guardar Entrada de Sueño",
+    "saved": "¡Entrada de sueño guardada!",
+    "hours": "horas",
+    "minutes": "minutos"
+  },
+
+  "tracking": {
+    "title": "Registre Cómo Se Siente",
+    "subtitle": "Anote sus síntomas y estado de ánimo",
+    "mood": "¿Cómo se siente hoy?",
+    "symptoms": "Síntomas",
+    "bodyMap": "Mapa Corporal",
+    "severity": "Gravedad",
+    "notes": "Notas",
+    "save": "Guardar Entrada",
+    "saved": "¡Entrada guardada!",
+    "moodLevels": {
+      "great": "Excelente",
+      "good": "Bien",
+      "okay": "Regular",
+      "bad": "Mal",
+      "awful": "Muy Mal"
+    }
+  },
+
+  "dashboard": {
+    "title": "Sus Análisis",
+    "subtitle": "Información a partir de sus datos de registro",
+    "moodTrends": "Tendencias de Ánimo",
+    "symptomFrequency": "Frecuencia de Síntomas",
+    "weatherCorrelation": "Correlaciones Climáticas",
+    "sleepInsights": "Análisis del Sueño",
+    "noDataYet": "Aún no hay datos",
+    "noDataDesc": "Comience a registrar a diario para ver sus análisis. Necesitará al menos unos días de datos.",
+    "periodWeek": "Semana",
+    "periodMonth": "Mes",
+    "period3Months": "3 Meses",
+    "periodAll": "Todo"
+  },
+
+  "journey": {
+    "title": "Guía de Viaje",
+    "subtitle": "Consulte las condiciones de salud en su destino",
+    "searchPlaceholder": "Buscar un destino...",
+    "addStop": "Añadir una parada",
+    "checkConditions": "Consultar Condiciones",
+    "results": "Resultados"
+  },
+
+  "healthMap": {
+    "title": "Mapa de Salud",
+    "layers": "Capas del Mapa",
+    "airQuality": "Calidad del Aire",
+    "fluActivity": "Actividad Gripal",
+    "pollen": "Polen"
+  },
+
+  "privacy": {
+    "title": "Aviso de Privacidad",
+    "version": "Versión {{version}} · Última actualización {{date}}"
+  },
+
+  "language": {
+    "title": "Idioma",
+    "selectLanguage": "Seleccionar idioma",
+    "current": "Idioma actual"
+  }
+}
